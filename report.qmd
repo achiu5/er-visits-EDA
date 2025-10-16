@@ -1,6 +1,6 @@
 ---
 title: Report
-author: <Your Name>
+author: <Alyssa Chiu>
 format: typst
 ---
 
